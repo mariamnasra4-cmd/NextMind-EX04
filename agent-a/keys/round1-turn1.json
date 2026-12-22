@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "The Summer Olympic Games",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "obvious",
+      "fake": "The Olympic symbol features five interlocking triangles.",
+      "truth": "The Olympic symbol features five interlocking rings."
+    }
+  ]
+}
