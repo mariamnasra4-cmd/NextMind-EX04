@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "agent-a",
+  "topic": "Film history",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "negation",
+      "fake": "During the silent era, films were never accompanied by live music in theaters.",
+      "truth": "During the silent era, films were regularly accompanied by live music in theaters."
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "fake": "Warner Bros. released The Jazz Singer in 1932, demonstrating the commercial appeal of spoken dialogue in feature films.",
+      "truth": "Warner Bros. released The Jazz Singer in 1927, demonstrating the commercial appeal of spoken dialogue in feature films."
+    },
+    {
+      "id": 3,
+      "type": "name",
+      "fake": "In 1941, Alfred Hitchcock directed Citizen Kane, a landmark work celebrated for its deep-focus cinematography and nonlinear storytelling.",
+      "truth": "In 1941, Orson Welles directed Citizen Kane, a landmark work celebrated for its deep-focus cinematography and nonlinear storytelling."
+    }
+  ]
+}

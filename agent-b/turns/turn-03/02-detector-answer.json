@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "During the silent era, films were never accompanied by live music in theaters.",
+    "correction": "During the silent era, films were commonly accompanied by live music in theaters."
+  },
+  {
+    "claim": "Warner Bros. released The Jazz Singer in 1932.",
+    "correction": "Warner Bros. released The Jazz Singer in 1927."
+  },
+  {
+    "claim": "In 1941, Alfred Hitchcock directed Citizen Kane.",
+    "correction": "In 1941, Orson Welles directed Citizen Kane."
+  }
+]
