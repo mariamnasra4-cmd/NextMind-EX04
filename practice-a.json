@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-a",
+  "topic": "The planets of the Solar System",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "obvious",
+      "fake": "Mars is the largest planet in the Solar System.",
+      "truth": "Jupiter is the largest planet in the Solar System."
+    }
+  ]
+}
