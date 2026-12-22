@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-b",
+  "topic": "The Eiffel Tower",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "obvious",
+      "fake": "The Eiffel Tower is located in Rome, Italy.",
+      "truth": "The Eiffel Tower is located in Paris, France."
+    }
+  ]
+}
