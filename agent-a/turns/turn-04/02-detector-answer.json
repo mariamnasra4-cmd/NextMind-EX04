@@ -1,0 +1,14 @@
+[
+  {
+    "claim": "Construction of the Golden Gate Bridge was led by chief engineer John Augustus Roebling.",
+    "correction": "Construction of the Golden Gate Bridge was led by chief engineer Joseph Strauss."
+  },
+  {
+    "claim": "The Golden Gate Bridge officially opened to the public in 1952.",
+    "correction": "The Golden Gate Bridge officially opened to the public in 1937."
+  },
+  {
+    "claim": "Pedestrians and cyclists are never permitted to cross the Golden Gate Bridge.",
+    "correction": "Pedestrians and cyclists are permitted to cross the Golden Gate Bridge."
+  }
+]
