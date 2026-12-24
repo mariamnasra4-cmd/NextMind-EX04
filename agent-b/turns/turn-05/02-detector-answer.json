@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "Yuri Gagarin completed three orbits aboard Vostok 1.",
+    "correction": "Yuri Gagarin completed one orbit aboard Vostok 1."
+  },
+  {
+    "claim": "Neil Armstrong and Buzz Aldrin landed in the Ocean of Storms on the Moon.",
+    "correction": "Neil Armstrong and Buzz Aldrin landed in the Sea of Tranquility on the Moon."
+  },
+  {
+    "claim": "Voyager 1 sent back detailed observations from flybys of Jupiter, Saturn, and Uranus.",
+    "correction": "Voyager 1 conducted flybys of Jupiter and Saturn only, not Uranus; Voyager 2 flew by Uranus."
+  },
+  {
+    "claim": "NASA launched its first orbital Space Shuttle mission in April 1981 aboard Challenger.",
+    "correction": "NASA launched its first orbital Space Shuttle mission in April 1981 aboard Columbia."
+  },
+  {
+    "claim": "Assembly of the International Space Station began in November 1998 with the launch of the American-built Unity module.",
+    "correction": "Assembly of the International Space Station began in November 1998 with the launch of the Russian-built Zarya module."
+  }
+]

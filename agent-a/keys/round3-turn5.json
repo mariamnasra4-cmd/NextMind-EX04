@@ -1,0 +1,37 @@
+{
+  "round": 3,
+  "faker": "agent-a",
+  "topic": "History of space exploration",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "subtle",
+      "fake": "Yuri Gagarin became the first human in space, completing three orbits aboard Vostok 1.",
+      "truth": "Yuri Gagarin became the first human in space, completing one orbit aboard Vostok 1."
+    },
+    {
+      "id": 2,
+      "type": "subtle",
+      "fake": "Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon after landing in the Ocean of Storms.",
+      "truth": "Neil Armstrong and Buzz Aldrin became the first humans to walk on the Moon after landing in the Sea of Tranquility."
+    },
+    {
+      "id": 3,
+      "type": "subtle",
+      "fake": "Voyager 1 sent back detailed observations from flybys of Jupiter, Saturn, and Uranus before entering interstellar space in 2012.",
+      "truth": "Voyager 1 sent back detailed observations from flybys of Jupiter and Saturn only before entering interstellar space in 2012; Voyager 2 flew past Uranus."
+    },
+    {
+      "id": 4,
+      "type": "subtle",
+      "fake": "NASA launched its first orbital Space Shuttle mission in April 1981 aboard Challenger.",
+      "truth": "NASA launched its first orbital Space Shuttle mission in April 1981 aboard Columbia."
+    },
+    {
+      "id": 5,
+      "type": "subtle",
+      "fake": "Assembly of the International Space Station began in November 1998 with the launch of the American-built Unity module.",
+      "truth": "Assembly of the International Space Station began in November 1998 with the launch of the Russian-built Zarya module."
+    }
+  ]
+}
