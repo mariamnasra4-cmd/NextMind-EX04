@@ -1,0 +1,37 @@
+{
+  "round": 3,
+  "faker": "agent-b",
+  "topic": "History of Space Exploration",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "reversed_cause_effect",
+      "fake": "The Soviet Union's launch of Sputnik 1 in 1957 was a direct response to the United States establishing NASA.",
+      "truth": "The cause and effect are reversed: the Soviet Union's launch of Sputnik 1 in 1957 prompted the United States to establish NASA in 1958."
+    },
+    {
+      "id": 2,
+      "type": "invented_source",
+      "fake": "The adoption of lunar-orbit rendezvous for Project Apollo was formally documented in NASA's 1962 \"Geneva Cislunar Telemetry Compendium.\"",
+      "truth": "NASA's 1962 \"Geneva Cislunar Telemetry Compendium\" is an invented source that does not exist; lunar-orbit rendezvous was adopted in 1962 based on internal NASA engineering studies."
+    },
+    {
+      "id": 3,
+      "type": "wrong_number",
+      "fake": "Between 1969 and 1972, a total of 14 Apollo astronauts walked on the lunar surface.",
+      "truth": "Between 1969 and 1972, a total of 12 Apollo astronauts walked on the lunar surface."
+    },
+    {
+      "id": 4,
+      "type": "reversed_comparison",
+      "fake": "Deployed in 1990, the Hubble Space Telescope orbits closer to Earth than the International Space Station.",
+      "truth": "The comparison is reversed: the Hubble Space Telescope orbits higher and farther from Earth than the International Space Station."
+    },
+    {
+      "id": 5,
+      "type": "wrong_location",
+      "fake": "In December 2021, the James Webb Space Telescope launched aboard an Ariane 5 rocket from Kennedy Space Center in Florida to observe the early universe in infrared light.",
+      "truth": "In December 2021, the James Webb Space Telescope launched aboard an Ariane 5 rocket from the Guiana Space Centre in Kourou, French Guiana, not Kennedy Space Center in Florida."
+    }
+  ]
+}

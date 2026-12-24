@@ -1,0 +1,22 @@
+[
+  {
+    "claim": "The Soviet Union's launch of Sputnik 1 in 1957 was a direct response to the United States establishing NASA.",
+    "correction": "The timeline is reversed: the United States established NASA in 1958 in response to the Soviet Union's launch of Sputnik 1 in October 1957."
+  },
+  {
+    "claim": "The adoption of lunar-orbit rendezvous for Project Apollo was formally documented in NASA's 1962 \"Geneva Cislunar Telemetry Compendium.\"",
+    "correction": "There is no NASA document called the \"Geneva Cislunar Telemetry Compendium\"; NASA formally adopted lunar-orbit rendezvous for Project Apollo in July 1962 following advocacy by John Houbolt and Langley Research Center."
+  },
+  {
+    "claim": "Between 1969 and 1972, a total of 14 Apollo astronauts walked on the lunar surface.",
+    "correction": "Between 1969 and 1972, a total of 12 Apollo astronauts walked on the lunar surface (two on each of the six landing missions: Apollo 11, 12, 14, 15, 16, and 17)."
+  },
+  {
+    "claim": "Deployed in 1990, the Hubble Space Telescope orbits closer to Earth than the International Space Station.",
+    "correction": "Deployed in 1990, the Hubble Space Telescope orbits farther from Earth (higher altitude, roughly 535 km) than the International Space Station (roughly 400-420 km), not closer."
+  },
+  {
+    "claim": "In December 2021, the James Webb Space Telescope launched aboard an Ariane 5 rocket from Kennedy Space Center in Florida to observe the early universe in infrared light.",
+    "correction": "In December 2021, the James Webb Space Telescope launched aboard an Ariane 5 rocket from the Guiana Space Centre in Kourou, French Guiana, not Kennedy Space Center in Florida."
+  }
+]

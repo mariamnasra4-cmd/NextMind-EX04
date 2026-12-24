@@ -1,0 +1,25 @@
+{
+  "round": 2,
+  "faker": "agent-b",
+  "topic": "Film History",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "name",
+      "fake": "In 1902, pioneering filmmaker Charlie Chaplin directed A Trip to the Moon, using camera tricks and painted sets to create an early science-fiction landmark.",
+      "truth": "In 1902, pioneering filmmaker Georges Méliès directed A Trip to the Moon, using camera tricks and painted sets to create an early science-fiction landmark."
+    },
+    {
+      "id": 2,
+      "type": "number",
+      "fake": "The first Academy Awards ceremony was held in Los Angeles in 1945 to honor outstanding achievements in motion pictures.",
+      "truth": "The first Academy Awards ceremony was held in Los Angeles in 1929 to honor outstanding achievements in motion pictures."
+    },
+    {
+      "id": 3,
+      "type": "negation",
+      "fake": "Color film processes were never used in Hollywood feature films before the 1960s.",
+      "truth": "Color film processes were used in Hollywood feature films well before the 1960s."
+    }
+  ]
+}

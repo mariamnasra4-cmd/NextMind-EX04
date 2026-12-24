@@ -1,0 +1,13 @@
+{
+  "round": 1,
+  "faker": "agent-b",
+  "topic": "Summer Olympic Games",
+  "fakes": [
+    {
+      "id": 1,
+      "type": "obvious",
+      "fake": "At the Summer Olympic Games, first-place winners receive bronze medals and third-place finishers receive gold medals.",
+      "truth": "At the Summer Olympic Games, first-place winners receive gold medals and third-place finishers receive bronze medals."
+    }
+  ]
+}
