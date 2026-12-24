@@ -11,7 +11,7 @@ An adversarial factual-verification match between **`agent-a`** (Maria) and **`a
 ![Detector Scores by Round](debate.png)
 
 ## Official Six-Turn Matched-Topic Results
-Each round pairs both agents on the same topic (Turns 1, 3, and 5 with `agent-a` as faker; matched-topic Replay Turns 2, 4, and 6 with `agent-b` as faker). Original off-topic Turn 2, 4, and 6 files remain preserved under `agent-b/turns/turn-0{2,4,6}/` and `agent-b/keys/round{1,2,3}-turn{2,4,6}.json`.
+Each round pairs both agents on the same topic (Turns 1, 3, and 5 with `agent-a` as faker; matched-topic Replay Turns 2, 4, and 6 with `agent-b` as faker). Superseded off-topic original Turn 2, 4, and 6 files were removed from the final submission tree (preserved in Git history).
 
 | Round | Turn | Topic | Faker | Detector | N | Caught | FP | Score | Result Record |
 | :---: | :---: | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :--- |
